@@ -1,1 +1,15 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=https://lance520yuan.github.io/zhuoyuan-notes/v/?id=fnsxqfehfc"><title>打开作品</title><a href="https://lance520yuan.github.io/zhuoyuan-notes/v/?id=fnsxqfehfc">打开作品</a></html>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>李卓远 · 博客已迁移</title><link rel="canonical" href="https://8.146.226.26/folio/documents/fnsxqfehfc/"><script>
+const prefix='/zhuoyuan-notes';
+const page=new URL(location.href);
+const route=page.pathname.startsWith(prefix+'/') ? page.pathname.slice(prefix.length) : '/';
+const target=new URL("https://8.146.226.26");
+target.pathname=route.replace(/^\/exhibits\//,'/work/');
+target.search=page.search;
+target.hash=page.hash;
+const item=page.searchParams.get('item');
+if (/^\/lab\/pixel-phone\/(read|play|demo|lab)\/?$/.test(target.pathname) && /^[a-z0-9-]{2,32}$/.test(item||'')) {
+  target.pathname=target.pathname.replace(/\/$/,'')+'/'+item;
+  target.searchParams.delete('item');
+}
+location.replace(target.href);
+</script><p><a href="https://8.146.226.26/folio/documents/fnsxqfehfc/">继续前往李卓远的博客</a></p></html>

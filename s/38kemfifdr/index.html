@@ -1,14 +1,15 @@
-<!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>一步一步看 Agent 循环 · 李卓远</title>
-    <meta name="description" content="李卓远的实验与手记。亲自试做的 Agent、小应用，以及从想法走到上线的过程。" />
-    <meta name="theme-color" content="#fafaf6" />
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23244cc2'/%3E%3Ctext x='5' y='29' font-family='Georgia' font-style='italic' font-weight='bold' font-size='35' fill='white'%3Ez.%3C/text%3E%3C/svg%3E" />
-    <script type="module" crossorigin src="/zhuoyuan-notes/assets/index-DD6dkR72.js"></script>
-    <link rel="stylesheet" crossorigin href="/zhuoyuan-notes/assets/style-index-CwFdxBtq.css">
-  <meta property="og:title" content="一步一步看 Agent 循环 · 李卓远"/><meta property="og:image" content="https://lance520yuan.github.io/zhuoyuan-notes/folio/maze.webp"/><meta property="og:url" content="https://lance520yuan.github.io/zhuoyuan-notes/s/38kemfifdr/"/></head>
-  <body><div id="root"></div></body>
-</html>
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>李卓远 · 博客已迁移</title><link rel="canonical" href="https://8.146.226.26/s/38kemfifdr/"><script>
+const prefix='/zhuoyuan-notes';
+const page=new URL(location.href);
+const route=page.pathname.startsWith(prefix+'/') ? page.pathname.slice(prefix.length) : '/';
+const target=new URL("https://8.146.226.26");
+target.pathname=route.replace(/^\/exhibits\//,'/work/');
+target.search=page.search;
+target.hash=page.hash;
+const item=page.searchParams.get('item');
+if (/^\/lab\/pixel-phone\/(read|play|demo|lab)\/?$/.test(target.pathname) && /^[a-z0-9-]{2,32}$/.test(item||'')) {
+  target.pathname=target.pathname.replace(/\/$/,'')+'/'+item;
+  target.searchParams.delete('item');
+}
+location.replace(target.href);
+</script><p><a href="https://8.146.226.26/s/38kemfifdr/">继续前往李卓远的博客</a></p></html>
