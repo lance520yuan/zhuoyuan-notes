@@ -1,0 +1,11 @@
+name: 读者留言
+description: 给李卓远留一条公开留言，可以附图
+labels: ["guestbook"]
+body:
+  - type: textarea
+    id: message
+    attributes:
+      label: 留言
+      description: 可以粘贴或拖入图片。留言和回复将公开展示。
+    validations:
+      required: true
